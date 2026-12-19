@@ -22,7 +22,6 @@ Frigga/
 ├── backend/
 │   ├── models/Note.js       # Mongoose schema
 │   ├── routes/notes.js      # CRUD API routes
-│   ├── .env.example         # Env template
 │   └── server.js            # Express + MongoDB setup
 ├── frontend/
 │   ├── src/components/      # NoteForm.jsx, NoteList.jsx
